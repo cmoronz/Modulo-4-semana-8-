@@ -1,0 +1,3 @@
+- uname -a muestra información general del sistema, incluyendo el kernel, la arquitectura, el nombre del host y la versión del sistema operativo.
+- whoami muestra el nombre del usuario que ejecuta la sesión actual.
+- Conocer esta información es útil al administrar un servidor porque ayuda a verificar el entorno de ejecución, identificar la máquina correcta y saber qué usuario tiene los permisos para realizar cambios.
